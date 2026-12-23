@@ -1,0 +1,6 @@
+.godot/
+/android/
+/build/
+*.translation
+export_credentials.cfg
+__pycache__/

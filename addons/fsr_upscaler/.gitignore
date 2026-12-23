@@ -1,0 +1,6 @@
+# AMD's libraries (36 MB) and the switch-on file come from setup.py.
+/bin/amd_fidelityfx_*.dll
+/bin/*.part
+/bin/~*
+/fsr_upscaler.gdextension
+/fsr_upscaler.gdextension.uid

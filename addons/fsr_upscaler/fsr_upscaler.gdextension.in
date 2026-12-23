@@ -1,0 +1,17 @@
+[configuration]
+
+entry_symbol = "fsr_upscaler_init"
+compatibility_minimum = "4.5"
+reloadable = false
+
+[libraries]
+
+windows.x86_64 = "bin/fsr_upscaler.dll"
+
+[dependencies]
+
+windows.x86_64 = {
+	"bin/fsr_upscaler_layer.json": "",
+	"bin/amd_fidelityfx_loader_vk.dll": "",
+	"bin/amd_fidelityfx_upscaler_vk.dll": ""
+}
